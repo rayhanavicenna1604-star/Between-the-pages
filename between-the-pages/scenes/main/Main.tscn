@@ -1,17 +1,15 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environments/Meadow.tscn" id="1_meadow"]
+[ext_resource type="PackedScene" path="res://scenes/player/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://scenes/camera/CameraRig.tscn" id="3_camerarig"]
 
 [sub_resource type="Environment" id="Environment_main"]
 background_mode = 1
-background_color = Color(0.93, 0.89, 0.8, 1)
+background_color = Color(0.69, 0.85, 0.95, 1)
 ambient_light_source = 2
 ambient_light_color = Color(1, 1, 1, 1)
 ambient_light_energy = 0.5
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
-size = Vector2(20, 20)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
-albedo_color = Color(0.45, 0.65, 0.35, 1)
 
 [node name="Main" type="Node3D"]
 
@@ -22,17 +20,12 @@ environment = SubResource("Environment_main")
 transform = Transform3D(0.866, -0.383, 0.3214, 0, 0.6428, 0.766, -0.5, -0.6634, 0.5567, 0, 8, 0)
 shadow_enabled = true
 
-[node name="CameraRig" type="Node3D" parent="."]
-transform = Transform3D(0.7071, 0, 0.7071, 0, 1, 0, -0.7071, 0, 0.7071, 0, 0, 0)
-
-[node name="Camera3D" type="Camera3D" parent="CameraRig"]
-transform = Transform3D(1, 0, 0, 0, 0.8192, 0.5736, 0, -0.5736, 0.8192, 0, 11.47, 16.38)
-projection = 1
-size = 12.0
-far = 100.0
+[node name="CameraRig" parent="." instance=ExtResource("3_camerarig")]
+target_path = NodePath("../Player")
 
 [node name="Environment" type="Node3D" parent="."]
 
-[node name="Placeholder_Ground" type="MeshInstance3D" parent="Environment"]
-mesh = SubResource("PlaneMesh_ground")
-surface_material_override/0 = SubResource("StandardMaterial3D_ground")
+[node name="Meadow" parent="Environment" instance=ExtResource("1_meadow")]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 4.5)

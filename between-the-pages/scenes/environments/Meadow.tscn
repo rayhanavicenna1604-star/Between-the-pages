@@ -1,0 +1,432 @@
+[gd_scene load_steps=42 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mat_Grass"]
+albedo_color = Color(0.45, 0.7, 0.35, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Dirt"]
+albedo_color = Color(0.45, 0.32, 0.2, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Water"]
+albedo_color = Color(0.35, 0.6, 0.85, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Bark"]
+albedo_color = Color(0.4, 0.26, 0.14, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Leaf"]
+albedo_color = Color(0.25, 0.55, 0.25, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Leaf2"]
+albedo_color = Color(0.32, 0.62, 0.28, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Rock"]
+albedo_color = Color(0.55, 0.55, 0.58, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Rock2"]
+albedo_color = Color(0.48, 0.48, 0.52, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Wood"]
+albedo_color = Color(0.6, 0.42, 0.25, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_WoodDark"]
+albedo_color = Color(0.45, 0.3, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Stem"]
+albedo_color = Color(0.3, 0.6, 0.25, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_MushroomStem"]
+albedo_color = Color(0.93, 0.9, 0.8, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Red"]
+albedo_color = Color(0.8, 0.15, 0.15, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_MushroomBrown"]
+albedo_color = Color(0.5, 0.3, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Hill1"]
+albedo_color = Color(0.35, 0.58, 0.32, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Hill2"]
+albedo_color = Color(0.28, 0.5, 0.35, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Cloud"]
+albedo_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Sun"]
+albedo_color = Color(1, 0.9, 0.4, 1)
+shading_mode = 0
+
+[sub_resource type="BoxMesh" id="Box_12_0p2_12"]
+size = Vector3(12, 0.2, 12)
+
+[sub_resource type="BoxMesh" id="Box_12_0p8_12"]
+size = Vector3(12, 0.8, 12)
+
+[sub_resource type="BoxMesh" id="Box_1p6_0p04_12"]
+size = Vector3(1.6, 0.04, 12)
+
+[sub_resource type="BoxShape3D" id="Shape_Ground"]
+size = Vector3(12, 1, 12)
+
+[sub_resource type="CylinderMesh" id="Cyl_0p15_0p22_1p4"]
+top_radius = 0.15
+bottom_radius = 0.22
+height = 1.4
+radial_segments = 16
+
+[sub_resource type="SphereMesh" id="Sphere_1"]
+radius = 1
+height = 2
+radial_segments = 24
+rings = 12
+
+[sub_resource type="CylinderMesh" id="Cyl_0p025_0p025_0p7"]
+top_radius = 0.025
+bottom_radius = 0.025
+height = 0.7
+radial_segments = 16
+
+[sub_resource type="SphereMesh" id="Sphere_0p15"]
+radius = 0.15
+height = 0.3
+radial_segments = 24
+rings = 12
+
+[sub_resource type="StandardMaterial3D" id="Mat_FlowerPink"]
+albedo_color = Color(0.95, 0.5, 0.7, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_FlowerYellow"]
+albedo_color = Color(1, 0.85, 0.2, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_FlowerWhite"]
+albedo_color = Color(0.97, 0.97, 0.95, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_FlowerPurple"]
+albedo_color = Color(0.6, 0.4, 0.85, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_FlowerOrange"]
+albedo_color = Color(1, 0.6, 0.2, 1)
+
+[sub_resource type="SphereMesh" id="Sphere_0p5"]
+radius = 0.5
+height = 1
+radial_segments = 24
+rings = 12
+
+[sub_resource type="CylinderMesh" id="Cyl_0p05_0p06_0p3"]
+top_radius = 0.05
+bottom_radius = 0.06
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="SphereMesh" id="Sphere_0p16"]
+radius = 0.16
+height = 0.32
+radial_segments = 24
+rings = 12
+
+[sub_resource type="BoxMesh" id="Box_2p8_0p12_1p2"]
+size = Vector3(2.8, 0.12, 1.2)
+
+[sub_resource type="BoxMesh" id="Box_0p3_0p14_1p2"]
+size = Vector3(0.3, 0.14, 1.2)
+
+[sub_resource type="BoxMesh" id="Box_2p8_0p1_0p1"]
+size = Vector3(2.8, 0.1, 0.1)
+
+[sub_resource type="BoxMesh" id="Box_0p1_0p34_0p1"]
+size = Vector3(0.1, 0.34, 0.1)
+
+[sub_resource type="SphereMesh" id="Sphere_2p6"]
+radius = 2.6
+height = 5.2
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="Sphere_2p5"]
+radius = 2.5
+height = 5
+radial_segments = 24
+rings = 12
+
+[sub_resource type="SphereMesh" id="Sphere_2p2"]
+radius = 2.2
+height = 4.4
+radial_segments = 24
+rings = 12
+
+[node name="Meadow" type="Node3D"]
+
+[node name="Ground" type="Node3D" parent="."]
+
+[node name="Trees" type="Node3D" parent="."]
+
+[node name="Flowers" type="Node3D" parent="."]
+
+[node name="Rocks" type="Node3D" parent="."]
+
+[node name="Mushrooms" type="Node3D" parent="."]
+
+[node name="Bridge" type="Node3D" parent="."]
+
+[node name="Background" type="Node3D" parent="."]
+
+[node name="Placeholder_Ground_Top" type="MeshInstance3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+mesh = SubResource("Box_12_0p2_12")
+surface_material_override/0 = SubResource("Mat_Grass")
+
+[node name="Placeholder_Ground_Base" type="MeshInstance3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6, 0)
+mesh = SubResource("Box_12_0p8_12")
+surface_material_override/0 = SubResource("Mat_Dirt")
+
+[node name="Placeholder_Stream" type="MeshInstance3D" parent="Ground"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.02, 0)
+mesh = SubResource("Box_1p6_0p04_12")
+surface_material_override/0 = SubResource("Mat_Water")
+
+[node name="GroundCollision" type="StaticBody3D" parent="Ground"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/GroundCollision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("Shape_Ground")
+
+[node name="Placeholder_Tree_01" type="Node3D" parent="Trees"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, -2.5)
+
+[node name="Placeholder_Tree_01_Trunk" type="MeshInstance3D" parent="Trees/Placeholder_Tree_01"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("Cyl_0p15_0p22_1p4")
+surface_material_override/0 = SubResource("Mat_Bark")
+
+[node name="Placeholder_Tree_01_Leaves" type="MeshInstance3D" parent="Trees/Placeholder_Tree_01"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Leaf")
+
+[node name="Placeholder_Tree_02" type="Node3D" parent="Trees"]
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, -4.3, 0, 1.2)
+
+[node name="Placeholder_Tree_02_Trunk" type="MeshInstance3D" parent="Trees/Placeholder_Tree_02"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("Cyl_0p15_0p22_1p4")
+surface_material_override/0 = SubResource("Mat_Bark")
+
+[node name="Placeholder_Tree_02_Leaves" type="MeshInstance3D" parent="Trees/Placeholder_Tree_02"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Leaf2")
+
+[node name="Placeholder_Tree_03" type="Node3D" parent="Trees"]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 4.2, 0, -3.5)
+
+[node name="Placeholder_Tree_03_Trunk" type="MeshInstance3D" parent="Trees/Placeholder_Tree_03"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("Cyl_0p15_0p22_1p4")
+surface_material_override/0 = SubResource("Mat_Bark")
+
+[node name="Placeholder_Tree_03_Leaves" type="MeshInstance3D" parent="Trees/Placeholder_Tree_03"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Leaf")
+
+[node name="Placeholder_Flower_01" type="Node3D" parent="Flowers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 2.5)
+
+[node name="Placeholder_Flower_01_Stem" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_01"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("Cyl_0p025_0p025_0p7")
+surface_material_override/0 = SubResource("Mat_Stem")
+
+[node name="Placeholder_Flower_01_Head" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_01"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+mesh = SubResource("Sphere_0p15")
+surface_material_override/0 = SubResource("Mat_FlowerPink")
+
+[node name="Placeholder_Flower_02" type="Node3D" parent="Flowers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 3.2)
+
+[node name="Placeholder_Flower_02_Stem" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_02"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("Cyl_0p025_0p025_0p7")
+surface_material_override/0 = SubResource("Mat_Stem")
+
+[node name="Placeholder_Flower_02_Head" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_02"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+mesh = SubResource("Sphere_0p15")
+surface_material_override/0 = SubResource("Mat_FlowerYellow")
+
+[node name="Placeholder_Flower_03" type="Node3D" parent="Flowers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, 2.2)
+
+[node name="Placeholder_Flower_03_Stem" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_03"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("Cyl_0p025_0p025_0p7")
+surface_material_override/0 = SubResource("Mat_Stem")
+
+[node name="Placeholder_Flower_03_Head" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_03"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+mesh = SubResource("Sphere_0p15")
+surface_material_override/0 = SubResource("Mat_FlowerWhite")
+
+[node name="Placeholder_Flower_04" type="Node3D" parent="Flowers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 2)
+
+[node name="Placeholder_Flower_04_Stem" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("Cyl_0p025_0p025_0p7")
+surface_material_override/0 = SubResource("Mat_Stem")
+
+[node name="Placeholder_Flower_04_Head" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_04"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+mesh = SubResource("Sphere_0p15")
+surface_material_override/0 = SubResource("Mat_FlowerPurple")
+
+[node name="Placeholder_Flower_05" type="Node3D" parent="Flowers"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 0, 3.4)
+
+[node name="Placeholder_Flower_05_Stem" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("Cyl_0p025_0p025_0p7")
+surface_material_override/0 = SubResource("Mat_Stem")
+
+[node name="Placeholder_Flower_05_Head" type="MeshInstance3D" parent="Flowers/Placeholder_Flower_05"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+mesh = SubResource("Sphere_0p15")
+surface_material_override/0 = SubResource("Mat_FlowerOrange")
+
+[node name="Placeholder_Rock_01" type="MeshInstance3D" parent="Rocks"]
+transform = Transform3D(1, 0, 0, 0, 0.7, 0, 0, 0, 0.8, -2, 0.21, -0.5)
+mesh = SubResource("Sphere_0p5")
+surface_material_override/0 = SubResource("Mat_Rock")
+
+[node name="Placeholder_Rock_02" type="MeshInstance3D" parent="Rocks"]
+transform = Transform3D(0.7, 0, 0, 0, 0.5, 0, 0, 0, 0.6, 0.5, 0.15, -3.5)
+mesh = SubResource("Sphere_0p5")
+surface_material_override/0 = SubResource("Mat_Rock2")
+
+[node name="Placeholder_Rock_03" type="MeshInstance3D" parent="Rocks"]
+transform = Transform3D(1.3, 0, 0, 0, 0.9, 0, 0, 0, 1, 4.5, 0.27, 0)
+mesh = SubResource("Sphere_0p5")
+surface_material_override/0 = SubResource("Mat_Rock")
+
+[node name="Placeholder_Mushroom_01" type="Node3D" parent="Mushrooms"]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, -3.2, 0, 3.6)
+
+[node name="Placeholder_Mushroom_01_Stem" type="MeshInstance3D" parent="Mushrooms/Placeholder_Mushroom_01"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+mesh = SubResource("Cyl_0p05_0p06_0p3")
+surface_material_override/0 = SubResource("Mat_MushroomStem")
+
+[node name="Placeholder_Mushroom_01_Cap" type="MeshInstance3D" parent="Mushrooms/Placeholder_Mushroom_01"]
+transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 1, 0, 0.32, 0)
+mesh = SubResource("Sphere_0p16")
+surface_material_override/0 = SubResource("Mat_Red")
+
+[node name="Placeholder_Mushroom_02" type="Node3D" parent="Mushrooms"]
+transform = Transform3D(1.6, 0, 0, 0, 1.6, 0, 0, 0, 1.6, -2.8, 0, -3.4)
+
+[node name="Placeholder_Mushroom_02_Stem" type="MeshInstance3D" parent="Mushrooms/Placeholder_Mushroom_02"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+mesh = SubResource("Cyl_0p05_0p06_0p3")
+surface_material_override/0 = SubResource("Mat_MushroomStem")
+
+[node name="Placeholder_Mushroom_02_Cap" type="MeshInstance3D" parent="Mushrooms/Placeholder_Mushroom_02"]
+transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 1, 0, 0.32, 0)
+mesh = SubResource("Sphere_0p16")
+surface_material_override/0 = SubResource("Mat_MushroomBrown")
+
+[node name="Placeholder_Bridge_Deck" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.2, 1)
+mesh = SubResource("Box_2p8_0p12_1p2")
+surface_material_override/0 = SubResource("Mat_Wood")
+
+[node name="Placeholder_Bridge_Support_A" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.07, 1)
+mesh = SubResource("Box_0p3_0p14_1p2")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Support_B" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.07, 1)
+mesh = SubResource("Box_0p3_0p14_1p2")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Rail_L" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.55, 0.45)
+mesh = SubResource("Box_2p8_0p1_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Post_LA" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.43, 0.45)
+mesh = SubResource("Box_0p1_0p34_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Post_LB" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3, 0.43, 0.45)
+mesh = SubResource("Box_0p1_0p34_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Rail_R" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.55, 1.55)
+mesh = SubResource("Box_2p8_0p1_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Post_RA" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.43, 1.55)
+mesh = SubResource("Box_0p1_0p34_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Bridge_Post_RB" type="MeshInstance3D" parent="Bridge"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3, 0.43, 1.55)
+mesh = SubResource("Box_0p1_0p34_0p1")
+surface_material_override/0 = SubResource("Mat_WoodDark")
+
+[node name="Placeholder_Background_Hill_01" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 0.42, 0, 0, 0, 1, -7.5, 0, -7.5)
+mesh = SubResource("Sphere_2p6")
+surface_material_override/0 = SubResource("Mat_Hill1")
+
+[node name="Placeholder_Background_Hill_02" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 0.45, 0, 0, 0, 1, -8.5, 0, -2.5)
+mesh = SubResource("Sphere_2p5")
+surface_material_override/0 = SubResource("Mat_Hill2")
+
+[node name="Placeholder_Background_Hill_03" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 0.45, 0, 0, 0, 1, -2.5, 0, -8.5)
+mesh = SubResource("Sphere_2p5")
+surface_material_override/0 = SubResource("Mat_Hill2")
+
+[node name="Placeholder_Background_Hill_04" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 0.45, 0, 0, 0, 1, 3.5, 0, -8.5)
+mesh = SubResource("Sphere_2p2")
+surface_material_override/0 = SubResource("Mat_Hill1")
+
+[node name="Placeholder_Background_Hill_05" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 0.45, 0, 0, 0, 1, -8.5, 0, 4)
+mesh = SubResource("Sphere_2p2")
+surface_material_override/0 = SubResource("Mat_Hill1")
+
+[node name="Placeholder_Background_Sun" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4.5, -10)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Sun")
+
+[node name="Placeholder_Background_Cloud_01" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1.6, 0, 0, 0, 0.6, 0, 0, 0, 1, -9, 3.2, 1)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Cloud")
+
+[node name="Placeholder_Background_Cloud_02" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1.6, 0, 0, 0, 0.6, 0, 0, 0, 1, -9, 3.5, 2.4)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Cloud")
+
+[node name="Placeholder_Background_Cloud_03" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1.6, 0, 0, 0, 0.6, 0, 0, 0, 1, -1, 3.4, -8)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Cloud")
+
+[node name="Placeholder_Background_Cloud_04" type="MeshInstance3D" parent="Background"]
+transform = Transform3D(1.6, 0, 0, 0, 0.6, 0, 0, 0, 1, 0.2, 3.2, -8.4)
+mesh = SubResource("Sphere_1")
+surface_material_override/0 = SubResource("Mat_Cloud")
